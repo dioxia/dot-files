@@ -1,0 +1,29 @@
+{
+  "name": "home-bin",
+  "version": "0.1.0",
+  "description": "home-bin",
+  "license": "MIT",
+  "author": "dioxia",
+  "type": "module",
+  "scripts": {
+    "truff": "truff version"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/dioxia/dot-files.git"
+  },
+  "keywords": [
+    "dioxia",
+    "nodejs",
+    "npm",
+    "home",
+    "bin",
+    "executables"
+  ],
+  "devDependencies": {
+    "ganache": "^7.9.2",
+    "prettier": "^3.9.4",
+    "shelljs": "^0.10.0",
+    "truffle": "^4.1.17"
+  }
+}
